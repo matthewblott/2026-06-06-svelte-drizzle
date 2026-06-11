@@ -10,19 +10,19 @@ export const getTodos = query(async () => db.query.todos.findMany());
 //   })
 // );
 
-export const getTodoById = query(v.number(), async (id) =>
-  await db.query.todos.findFirst({
-    where: (todos, { eq }) => eq(todos.id, id),
-  })
-);
+// export const getTodoById = query(v.number(), async (id) =>
+//   await db.query.todos.findFirst({
+//     where: (todos, { eq }) => eq(todos.id, id),
+//   })
+// );
 
-export const create_todo = form(v.object({
-    title: v.pipe(v.string(), v.nonEmpty()),
-    description: v.pipe(v.string(), v.nonEmpty()),
-  }),
-  async ({ title, description }) => {
-    // const todo = db.query.todos.insert({ title, description });
-    // return { todo };
-  });
-  
-
+// export const create_todo = form(v.object({
+//     title: v.pipe(v.string(), v.nonEmpty()),
+//     description: v.pipe(v.string(), v.nonEmpty()),
+//   }),
+//   async ({ title, description }) => {
+//     // const todo = db.query.todos.insert({ title, description });
+//     // return { todo };
+//   });
+//   
+//
